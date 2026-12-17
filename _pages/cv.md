@@ -7,7 +7,9 @@ author_profile: true
 
 Professional
 ======
-* Software Engineer at MathWorks, 2022 - Present
+
+* Software Engineer at Google, 2026.12 - Present
+* Software Engineer at MathWorks, 2022.06 - 2026.12
 
 Education
 ======
